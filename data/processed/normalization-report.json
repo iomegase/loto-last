@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-01T11:07:58.518Z",
-  "rawRows": 7699,
-  "normalizedDraws": 7699,
+  "generatedAt": "2026-12-03T21:42:49.837Z",
+  "rawRows": 7700,
+  "normalizedDraws": 7700,
   "duplicatesRemoved": 0,
   "duplicateProvenance": [],
   "historicDraws": 4858,
-  "modernDraws": 2841,
+  "modernDraws": 2842,
   "dateRange": {
     "first": "1976-05-19",
-    "last": "2026-11-30"
+    "last": "2026-12-02"
   }
 }
